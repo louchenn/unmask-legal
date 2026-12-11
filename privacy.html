@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Datenschutzerklärung · UNMASK</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="draft-banner"><strong>ENTWURF</strong> – nicht veröffentlichen. Rechtliche Prüfung erforderlich.</div>
+  <header class="site-header">
+    <a class="brand" href="index.html">UNMASK</a>
+    <nav><a href="index.html">Start</a>
+<a href="privacy.html" class="active">Datenschutz</a>
+<a href="terms.html">Bedingungen</a>
+<a href="imprint.html">Impressum</a>
+<a href="licenses.html">Lizenzen</a>
+<a href="security.html">Sicherheit</a>
+<a href="support.html">Support</a></nav>
+  </header>
+  <main>
+    <p class="eyebrow">UNMASK – Autismus Support</p>
+    <h1>Datenschutzerklärung</h1>
+    <blockquote><strong>ENTWURF – NICHT VERÖFFENTLICHEN</strong> Diese Datenschutzerklärung ist ein vorbereiteter Entwurf. Sie muss vor Veröffentlichung anwaltlich geprüft und an die tatsächliche technische Umsetzung angepasst werden. Insbesondere CloudKit, Minderjährige, KI, Begleitfreigabe und Self-Hosting sind rechtlich zu prüfen.</blockquote>
+<p><strong>Stand:</strong> 11. Dezember 2026</p>
+<p><strong>Version:</strong> 0.1 – Entwurf</p>
+<blockquote><strong>Technischer Umsetzungsstand:</strong> Begleitcodes werden lokal im Keychain gehalten und aus SwiftData geleert; die Löschung umfasst inzwischen Watch-/Sleep-Daten und Backups. Age Gate und eine lokale Elternfreigabe sind eingebaut. Noch offen sind insbesondere der CloudKit-Zwei-Geräte-Test, eine externe Verifizierung der Elternfreigabe, die vollständige Durchsetzung aller Feature-Consents, Relay-Verschlüsselung, 24-Stunden-Log-Löschung und die anwaltliche Prüfung. Bis dahin darf dieser Text nicht als tatsächliche Datenschutzerklärung veröffentlicht werden.</blockquote>
+<h2>1. Verantwortliche Stelle</h2>
+<p>Verantwortlich für die Verarbeitung personenbezogener Daten im Sinne der DSGVO ist:</p>
+<p><strong>Louisa Tembeck</strong> Nassauer Ring 41 35435 Wettenberg Deutschland E-Mail: <a href="mailto:unmask.louisa@gmail.com">unmask.louisa@gmail.com</a></p>
+<p>Ein Datenschutzbeauftragter ist nicht bestellt. Ob eine Bestellungspflicht besteht, ist rechtlich zu prüfen.</p>
+<h2>2. Geltungsbereich</h2>
+<p>Diese Datenschutzerklärung gilt für:</p>
+<ul>
+<li>die iOS-App <strong>UNMASK – Autismus Support</strong></li>
+<li>die zugehörigen iOS-Widgets</li>
+<li>die watchOS-App und Watch-Widgets</li>
+<li>die optionale Begleitfunktion</li>
+<li>die optionale CloudKit-Synchronisierung</li>
+<li>das Feedback-Modul</li>
+</ul>
+<p>Sie gilt <strong>nicht</strong> für:</p>
+<ul>
+<li>Apple Health als eigenständigen Apple-Dienst</li>
+<li>iCloud als eigenständigen Apple-Dienst</li>
+<li>den App Store und Apple Payments</li>
+<li>einen selbst gehosteten Relay, der von der Nutzerin oder einem Dritten betrieben wird</li>
+<li>Websites oder Dienste Dritter</li>
+</ul>
+<p>Für diese Dienste gelten die Datenschutzbestimmungen der jeweiligen Anbieter.</p>
+<h2>3. Grundsätze</h2>
+<p>UNMASK ist lokal-first aufgebaut:</p>
+<ul>
+<li>Es gibt kein zentrales UNMASK-Benutzerkonto.</li>
+<li>Es gibt keine Werbung.</li>
+<li>Es gibt kein Tracking.</li>
+<li>Es gibt kein Analytics-SDK.</li>
+<li>Es gibt kein Crash-Reporting-SDK.</li>
+<li>Es gibt keine externe KI-API.</li>
+<li>Die App verarbeitet Daten auf dem Gerät.</li>
+<li>CloudKit und Begleitfreigabe sind optional, aber technisch möglich.</li>
+<li>Die Anbieterin betreibt keinen zentralen Begleit-Relay.</li>
+</ul>
+<p><strong>Wichtig:</strong> „Lokal-first“ bedeutet nicht, dass alle Daten ausschließlich auf dem Gerät bleiben. Bei aktiviertem CloudKit, iCloud-Backup, Begleitfreigabe oder Feedback verlassen Daten das Gerät.</p>
+<h2>4. Welche Daten verarbeitet werden</h2>
+<h3>4.1 Profil- und App-Daten</h3>
+<ul>
+<li>Name oder Spitzname</li>
+<li>Rolle (Person mit Autismus oder Begleitperson)</li>
+<li>Farbschema und Darstellung</li>
+<li>Energie-/Spoon-Einstellungen</li>
+<li>Benachrichtigungseinstellungen</li>
+<li>App-Sperre und diskretes App-Symbol</li>
+<li>Sprache und technische Einstellungen</li>
+<li>Zeitstempel und lokale IDs</li>
+</ul>
+<h3>4.2 Alltags- und Planungsdaten</h3>
+<ul>
+<li>Aufgaben, Unteraufgaben, Notizen, Zeiten, Dauer, Kategorien</li>
+<li>Tagespläne und Energiebudget</li>
+<li>Erinnerungen und Countdowns</li>
+<li>Challenges und Check-ins</li>
+<li>Pausen</li>
+<li>Medikamente, Dosierungen, Einnahmezeiten und Einnahme-Logs</li>
+<li>Nebenwirkungen und Notizen</li>
+<li>Sicherheitsplan, Frühwarnzeichen, Kontakte und Telefonnummern</li>
+</ul>
+<h3>4.3 Stimmung, Ereignisse und persönliche Inhalte</h3>
+<ul>
+<li>Stimmungen und Stimmungsnotizen</li>
+<li>Meltdown-, Shutdown-, Overload- und Selbstverletzungs-Einträge</li>
+<li>Auslöser, was geholfen hat, Intensität und Notizen</li>
+<li>Gedanken, Fragen, Antworten und Wins</li>
+<li>eigene Ereignisarten</li>
+<li>Need-Now-Favoriten und Rückmeldungen</li>
+</ul>
+<h3>4.4 Gesundheits- und Sensordaten</h3>
+<p>Über Apple HealthKit und die Apple Watch können, jeweils nach Freigabe, verarbeitet werden:</p>
+<ul>
+<li>Herzfrequenz</li>
+<li>Herzfrequenzvariabilität (HRV)</li>
+<li>Ruhepuls</li>
+<li>Atemfrequenz</li>
+<li>Umgebungslautstärke</li>
+<li>Kopfhörerlautstärke</li>
+<li>Schlafanalyse</li>
+<li>Achtsamkeitsminuten</li>
+<li>Schritte</li>
+<li>Workouts</li>
+<li>Gehgeschwindigkeit</li>
+<li>Schrittlänge</li>
+<li>Walking Steadiness</li>
+<li>Sechs-Minuten-Gehtest</li>
+<li>hohe/niedrige Herzfrequenz-Ereignisse</li>
+<li>unregelmäßiger Herzrhythmus</li>
+<li>Walking-Steadiness-Warnungen</li>
+<li>Menstruationsfluss</li>
+<li>Basaltemperatur</li>
+<li>Handgelenkstemperatur</li>
+<li>Bewegungs- und Impulsdaten</li>
+<li>Mikrofon-Lärmpegel (nur bei geöffneter App, keine Audiodateien)</li>
+</ul>
+<p>Die App <strong>schreibt keine Daten in Apple Health</strong>. Sie liest nur, soweit freigegeben.</p>
+<h3>4.5 Begleitdaten</h3>
+<p>Bei einer Begleitfreigabe können verarbeitet werden:</p>
+<ul>
+<li>Anzeigename</li>
+<li>Begleitcode</li>
+<li>Freigabeberechtigungen</li>
+<li>Ablaufdatum</li>
+<li>Spoons, Aufgabenzahlen, Stimmungstrend</li>
+<li>Ereigniszahlen (Meltdown, Shutdown, Overload)</li>
+<li>Selbstverletzungs-Hinweis, wenn ausdrücklich freigegeben</li>
+<li>Burnout-Risiko</li>
+<li>abgeleitetes Watch-Stressrisiko und grobes Zeitfenster</li>
+<li>Hilfe-Signal</li>
+<li>Check-ins mit Status, Bedürfnissen, „reden?“-Antwort und kurzem Text</li>
+<li>Bestätigungen</li>
+</ul>
+<p><strong>Begleitcodes werden nicht über CloudKit synchronisiert.</strong> Sie werden lokal gespeichert und der Begleitperson mitgeteilt. Write-Tokens liegen im Keychain und werden nicht über CloudKit synchronisiert.</p>
+<h3>4.6 Technische Daten</h3>
+<ul>
+<li>lokale App-IDs und Zeitstempel</li>
+<li>CloudKit-Sync-Status</li>
+<li>Notification-IDs</li>
+<li>Widget-/Watch-Snapshots</li>
+<li>Relay-IP-Adressen, wenn ein Relay betrieben wird</li>
+<li>Fehler- und Statusmeldungen</li>
+</ul>
+<h3>4.7 Feedback</h3>
+<p>Wenn du das Feedback-Modul nutzt:</p>
+<ul>
+<li>Nachrichtenart</li>
+<li>Nachrichtentext</li>
+<li>optionale Antwortadresse</li>
+<li>App-Version</li>
+</ul>
+<p>Die Nachricht wird über deine Mail-App an <code>unmask.louisa@gmail.com</code> gesendet. Es gibt keinen automatischen Versand durch UNMASK.</p>
+<h2>5. Wo Daten gespeichert werden</h2>
+<h3>5.1 Lokal auf dem Gerät</h3>
+<ul>
+<li>SwiftData in Application Support</li>
+<li>UserDefaults</li>
+<li>Keychain für Write-Tokens</li>
+<li>App Group für Widgets und Watch</li>
+<li>interne Backups in Documents/UNMASK Sicherungen</li>
+</ul>
+<h3>5.2 iCloud/CloudKit</h3>
+<p>Wenn CloudKit aktiviert ist:</p>
+<ul>
+<li>Alle App-Daten außer Begleitcodes werden in die <strong>private iCloud-Datenbank</strong> des Apple-Accounts synchronisiert.</li>
+<li>Dazu können Gesundheitsdaten, Stimmungen, Notizen, Sicherheitsplan, Begleit-Zusammenfassungen und Check-ins gehören.</li>
+<li>Write-Tokens bleiben im Keychain.</li>
+<li>Begleitcodes werden technisch aus dem CloudKit-Store herausgehalten.</li>
+<li>Apple verarbeitet die Daten nach den Apple-Bedingungen.</li>
+<li>Die Daten können auf Apple-Servern außerhalb der EU liegen.</li>
+<li>UNMASK bietet keine eigene Ende-zu-Ende-Verschlüsselung für CloudKit.</li>
+</ul>
+<p>CloudKit kann in den App-Einstellungen deaktiviert werden, soweit die App diese Option anbietet.</p>
+<h3>5.3 iCloud-Gerätebackup</h3>
+<p>iOS kann App-Daten in ein iCloud-Gerätebackup aufnehmen. Ob das geschieht, hängt von deinen iOS-Einstellungen und deinem iCloud-Backup ab. UNMASK kann das nicht vollständig steuern.</p>
+<h3>5.4 Selbst gehosteter Relay</h3>
+<p>Die Anbieterin betreibt <strong>keinen zentralen Relay</strong>.</p>
+<p>Wenn du die Begleitfunktion nutzt, betreibst du oder eine von dir beauftragte Person den Relay. Dabei können folgende Daten auf dem Relay gespeichert werden:</p>
+<ul>
+<li>freigegebene Zusammenfassung</li>
+<li>Check-ins</li>
+<li>Hilfe-Signal</li>
+<li>Begleitcodes</li>
+<li>ggf. abgeleitetes Stressrisiko</li>
+<li>IP-Adressen in Server-Logs</li>
+</ul>
+<p>Der Relay-Betreiber ist für Datenschutz, Sicherheit, Löschung und Zugriff auf diesem Server verantwortlich. Die Anbieterin hat keinen Zugriff auf diesen Server, es sei denn, du betreibst ihn selbst.</p>
+<h3>5.5 Apple Health</h3>
+<p>Apple Health bleibt die Quelle der Gesundheitsdaten. UNMASK speichert eigene Tageskopien. Wenn du UNMASK-Daten löschst, bleiben die Originaldaten in Apple Health bestehen. Diese müssen dort separat verwaltet werden.</p>
+<h3>5.6 E-Mail</h3>
+<p>Feedback wird über deine Mail-App versendet. Dabei verarbeitet dein E-Mail-Anbieter die Nachricht. Der Empfang erfolgt über ein Gmail-Konto; Google kann Daten in den USA verarbeiten.</p>
+<h2>6. Zwecke und Rechtsgrundlagen</h2>
+<div class="table-wrap"><table>
+<thead><tr>
+<th>Zweck</th>
+<th>Daten</th>
+<th>Rechtsgrundlage</th>
+</tr></thead><tbody>
+<tr><td>Bereitstellung der App</td><td>Profil, Aufgaben, Stimmung, Einstellungen</td><td>Art. 6(1)(b) DSGVO</td></tr>
+<tr><td>Gesundheitsanalyse</td><td>HealthKit, Watch, Schlaf, Zyklus, Stress</td><td>Art. 9(2)(a) DSGVO – ausdrückliche Einwilligung</td></tr>
+<tr><td>Begleitfreigabe</td><td>Zusammenfassung, Check-ins, Hilfe-Signal</td><td>Art. 9(2)(a) DSGVO – ausdrückliche Einwilligung</td></tr>
+<tr><td>KI-Analyse</td><td>aggregierte App-/Gesundheitsdaten, optional Notizen</td><td>Art. 6(1)(a), ggf. Art. 9(2)(a) DSGVO</td></tr>
+<tr><td>CloudKit-Sync</td><td>alle App-Daten außer Codes</td><td>Art. 6(1)(a), ggf. Art. 9(2)(a) DSGVO</td></tr>
+<tr><td>Benachrichtigungen</td><td>Aufgaben, Medikamente, Check-ins</td><td>Art. 6(1)(a) DSGVO</td></tr>
+<tr><td>Feedback</td><td>Nachricht, E-Mail</td><td>Art. 6(1)(b) oder Art. 6(1)(f) DSGVO</td></tr>
+<tr><td>Relay-Sicherheit</td><td>IP-Adressen</td><td>Art. 6(1)(f) DSGVO</td></tr>
+<tr><td>Minderjährige</td><td>alle relevanten Daten</td><td>Art. 8 DSGVO + Art. 9(2)(a) DSGVO</td></tr>
+</tbody></table></div>
+<p>Die endgültige rechtliche Bewertung steht aus.</p>
+<h2>7. HealthKit und besondere Kategorien personenbezogener Daten</h2>
+<p>Gesundheitsdaten, Autismus, psychische Gesundheit, Selbstverletzung, Zyklusdaten und Stresswerte können besondere Kategorien personenbezogener Daten nach Art. 9 DSGVO sein.</p>
+<p>Die Verarbeitung erfolgt nur:</p>
+<ul>
+<li>nach ausdrücklicher Einwilligung,</li>
+<li>soweit für die gewählte Funktion erforderlich,</li>
+<li>auf dem Gerät oder in der von dir aktivierten iCloud,</li>
+<li>nicht zu Werbe- oder Trackingzwecken.</li>
+</ul>
+<p>Für Minderjährige unter 16 Jahren ist zusätzlich die Einwilligung der Erziehungsberechtigten erforderlich. In den USA kann für unter 13-Jährige COPPA gelten.</p>
+<h2>8. KI</h2>
+<p>UNMASK nutzt Apple Foundation Models lokal auf dem Gerät, sofern verfügbar. Es gibt keine externe KI-API und keinen API-Schlüssel.</p>
+<p>Die KI kann verarbeiten:</p>
+<ul>
+<li>aggregierte Stimmungs-, Aufgaben- und Ereignisdaten</li>
+<li>Gesundheitsaggregate</li>
+<li>optional Notizen, Gedanken und Wins</li>
+<li>nicht: Selbstverletzungsnotizen</li>
+<li>nicht: Zyklusdaten, soweit der Code das ausschließt</li>
+</ul>
+<p>Die KI ist standardmäßig aktiv. Sie kann in den Einstellungen deaktiviert werden. KI-Ausgaben können falsch sein und sind keine medizinische Beratung. KI-generierte Inhalte werden als solche gekennzeichnet.</p>
+<p>Für Minderjährige ist die KI nur mit Einwilligung der Erziehungsberechtigten und ohne Notizen/Gedanken vorgesehen.</p>
+<h2>9. Begleitung</h2>
+<p>Die Begleitfreigabe ist optional. Du entscheidest:</p>
+<ul>
+<li>ob du eine Begleitung einlädst,</li>
+<li>welche Kategorien sie sehen darf,</li>
+<li>ob Check-ins erlaubt sind,</li>
+<li>ob ein Zeitlimit gilt,</li>
+<li>ob ein Selbstverletzungs-Hinweis geteilt wird,</li>
+<li>ob ein abgeleitetes Stressrisiko geteilt wird.</li>
+</ul>
+<p>Die Begleitperson erhält nur die freigegebenen aggregierten Daten. Sie erhält keine Health-Rohdaten, keine Task-Titel, keine Gedanken, keine Notizen und keine Auslöser.</p>
+<p>Das Hilfe-Signal kann an alle aktiven Begleitungen gesendet werden, auch wenn einzelne Kategorien ausgeschaltet sind. Das ist eine Sicherheitsfunktion und wird gesondert erklärt.</p>
+<p>Für Minderjährige ist die Begleitfreigabe nur mit Einwilligung der Erziehungsberechtigten und besonderen Schutzmaßnahmen vorgesehen.</p>
+<h2>10. CloudKit</h2>
+<p>CloudKit ist optional. Wenn aktiviert:</p>
+<ul>
+<li>werden alle App-Daten außer Begleitcodes in die private iCloud-Datenbank synchronisiert.</li>
+<li>werden Write-Tokens nicht synchronisiert.</li>
+<li>können Daten auf Apple-Servern außerhalb der EU verarbeitet werden.</li>
+<li>gelten die Apple-Datenschutzbestimmungen zusätzlich.</li>
+<li>kann die Löschung nur über die App und die iCloud-Funktionen erfolgen.</li>
+</ul>
+<p>Die Anbieterin hat keinen Zugriff auf die private iCloud-Datenbank.</p>
+<h2>11. Empfänger</h2>
+<p>Empfänger können sein:</p>
+<ul>
+<li>Apple (HealthKit, iCloud/CloudKit, App Store, Apple Intelligence)</li>
+<li>ein von dir gewählter Self-Hosting-Relay-Betreiber</li>
+<li>eine von dir freigegebene Begleitperson</li>
+<li>dein E-Mail-Anbieter und Google/Gmail bei Feedback</li>
+<li>Strafverfolgungs- oder Aufsichtsbehörden, soweit gesetzlich verpflichtet</li>
+</ul>
+<p>Es gibt keine Werbe-, Analytics-, Tracking- oder Crash-Reporting-Empfänger.</p>
+<h2>12. Übermittlung in Drittländer</h2>
+<ul>
+<li>Apple kann Daten in den USA und anderen Ländern verarbeiten.</li>
+<li>Google/Gmail kann Daten in den USA verarbeiten.</li>
+<li>Ein selbst gehosteter Relay kann überall stehen; der Standort wird von dir oder dem Betreiber gewählt.</li>
+<li>Die Anbieterin betreibt keinen zentralen Relay.</li>
+</ul>
+<p>Für Apple und Google gelten deren Übermittlungsmechanismen (z. B. Standardvertragsklauseln oder Data Privacy Framework). Dies ist rechtlich zu prüfen.</p>
+<h2>13. Speicherdauer</h2>
+<div class="table-wrap"><table>
+<thead><tr>
+<th>Daten</th>
+<th>Speicherdauer</th>
+</tr></thead><tbody>
+<tr><td>Lokale App-Daten</td><td>bis du sie löschst</td></tr>
+<tr><td>Interne Backups</td><td>8 Wochen oder 8 Generationen, danach Löschung</td></tr>
+<tr><td>CloudKit-Daten</td><td>bis du sie in der App oder in iCloud löschst</td></tr>
+<tr><td>Relay-Zusammenfassungen</td><td>30 Tage nach letzter Aktualisierung</td></tr>
+<tr><td>Relay-Check-ins</td><td>7 Tage</td></tr>
+<tr><td>Relay-Logs/IP-Adressen</td><td>24 Stunden</td></tr>
+<tr><td>Feedback-E-Mails</td><td>6 Monate</td></tr>
+<tr><td>Apple Health</td><td>außerhalb von UNMASK; Apple-Health-Einstellungen</td></tr>
+</tbody></table></div>
+<p>Die Fristen sind Entwurf und müssen technisch umgesetzt und rechtlich geprüft werden.</p>
+<h2>14. Löschung</h2>
+<p>Du kannst in der App:</p>
+<ul>
+<li>einzelne Einträge löschen,</li>
+<li>alle UNMASK-Daten löschen,</li>
+<li>Begleitfreigaben beenden,</li>
+<li>CloudKit-Sync deaktivieren,</li>
+<li>interne Backups löschen.</li>
+</ul>
+<p>„Alle UNMASK-Daten löschen“ löscht alle App-eigenen Daten, einschließlich:</p>
+<ul>
+<li>SwiftData-Einträge</li>
+<li>HealthSnapshot</li>
+<li>WatchStressEvent</li>
+<li>WatchStressDay</li>
+<li>SleepRecoveryDay</li>
+<li>KI-Insights</li>
+<li>Begleitfreigaben</li>
+<li>Check-ins</li>
+<li>Audit-Log</li>
+<li>interne Backups</li>
+<li>Widget-/Watch-Snapshots</li>
+<li>lokale Benachrichtigungen</li>
+</ul>
+<p>Nicht gelöscht werden:</p>
+<ul>
+<li>Apple-Health-Quelldaten</li>
+<li>Daten in iCloud, die nicht von UNMASK stammen</li>
+<li>Daten auf einem selbst gehosteten Relay, wenn dieser nicht erreichbar ist</li>
+<li>Backups anderer Anbieter</li>
+</ul>
+<h2>15. Betroffenenrechte</h2>
+<p>Du hast nach der DSGVO das Recht auf:</p>
+<ul>
+<li>Auskunft (Art. 15)</li>
+<li>Berichtigung (Art. 16)</li>
+<li>Löschung (Art. 17)</li>
+<li>Einschränkung der Verarbeitung (Art. 18)</li>
+<li>Datenübertragbarkeit (Art. 20)</li>
+<li>Widerspruch (Art. 21)</li>
+<li>Widerruf einer Einwilligung (Art. 7(3))</li>
+<li>Beschwerde bei einer Aufsichtsbehörde (Art. 77)</li>
+</ul>
+<p>Für lokale Daten kannst du die Rechte direkt in der App ausüben. Für CloudKit-Daten über die App/iCloud. Für einen selbst gehosteten Relay wende dich an den Relay-Betreiber. Für Feedback-Daten an die oben genannte E-Mail-Adresse.</p>
+<h2>16. Datensicherheit</h2>
+<p>Umgesetzte oder vorgesehene Maßnahmen:</p>
+<ul>
+<li>Keychain für Write-Tokens</li>
+<li>App-Sperre mit Face ID/Gerätecode</li>
+<li>Privacy Cover im Hintergrund</li>
+<li>TLS für Relay-Verbindungen (vorgesehen)</li>
+<li>verschlüsselte Relay-Datenbank (vorgesehen)</li>
+<li>verschlüsselte Backups (vorgesehen)</li>
+<li>Zugriffsbeschränkung auf den Relay</li>
+<li>keine Audiodateien</li>
+<li>keine Werbe-/Tracking-SDKs</li>
+</ul>
+<p>Es wird <strong>keine Ende-zu-Ende-Verschlüsselung</strong> behauptet, soweit sie nicht technisch umgesetzt ist.</p>
+<h2>17. Minderjährige</h2>
+<p>Die App richtet sich auch an 12–15-Jährige.</p>
+<p>Für Minderjährige unter 16 Jahren ist die Einwilligung der Erziehungsberechtigten erforderlich. In den USA kann für unter 13-Jährige COPPA gelten.</p>
+<p>Vorgesehene Schutzmaßnahmen:</p>
+<ul>
+<li>neutraler Age Gate</li>
+<li>Elternfreigabe</li>
+<li>kindgerechte Datenschutzerklärung</li>
+<li>Begleitfreigabe nur mit Elternfreigabe</li>
+<li>KI nur mit Elternfreigabe und ohne Notizen</li>
+<li>CloudKit nur mit Elternfreigabe</li>
+<li>Selbstverletzungs-/Krisendaten nur mit zusätzlicher Freigabe</li>
+<li>Krisenhilfe sichtbar</li>
+</ul>
+<h2>18. Kein Tracking, keine Werbung</h2>
+<p>UNMASK enthält:</p>
+<ul>
+<li>keine Werbung</li>
+<li>kein Tracking</li>
+<li>keine Analytics</li>
+<li>kein Crash-Reporting</li>
+<li>keine Werbe-ID</li>
+<li>keine Standortverfolgung</li>
+<li>keine Weitergabe an Datenhändler</li>
+</ul>
+<h2>19. Änderungen</h2>
+<p>Diese Datenschutzerklärung kann angepasst werden, wenn sich die App, die Rechtslage oder die Datenverarbeitung ändert. Die aktuelle Version ist in der App und auf der Rechtsseite abrufbar.</p>
+<h2>20. Beschwerderecht</h2>
+<p>Du kannst dich bei einer Datenschutz-Aufsichtsbehörde beschweren. Zuständig ist voraussichtlich:</p>
+<p><strong>Hessischer Beauftragter für Datenschutz und Informationsfreiheit</strong> Gustav-Stresemann-Ring 1 65189 Wiesbaden Website: <a href="https://datenschutz.hessen.de/">https://datenschutz.hessen.de/</a></p>
+<p>Die Adresse ist vor Veröffentlichung zu prüfen.</p>
+<h2>21. Kontakt</h2>
+<p>Louisa Tembeck Nassauer Ring 41 35435 Wettenberg Deutschland E-Mail: <a href="mailto:unmask.louisa@gmail.com">unmask.louisa@gmail.com</a></p>
+  </main>
+  <footer>
+    <p>Louisa Tembeck · Nassauer Ring 41 · 35435 Wettenberg · <a href="mailto:unmask.louisa@gmail.com">unmask.louisa@gmail.com</a></p>
+    <p class="muted">Entwurf, keine Rechtsberatung. Apple, iPhone, Apple Watch, HealthKit und App Store sind Marken von Apple Inc.</p>
+  </footer>
+</body>
+</html>
