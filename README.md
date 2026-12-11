@@ -4,7 +4,13 @@
 >
 > Diese statische Seite enthält die vorbereiteten Rechtstexte. Sie darf erst nach anwaltlicher Prüfung und Entfernung des Entwurfsbanners veröffentlicht werden.
 
-## Vorschau
+## Vorschau-Deployment
+
+Entwurf mit `noindex` und Entwurfsbanner:
+
+https://louchenn.github.io/unmask-legal/
+
+## Lokale Vorschau
 
 ```bash
 cd legal-site
